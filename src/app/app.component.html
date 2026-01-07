@@ -17,4 +17,7 @@
 
     <!-- main router outlet -->
     <router-outlet></router-outlet>
+    
+    <!-- Chatbot (only when logged in) -->
+   <app-chat *ngIf="account"></app-chat>
 </div>

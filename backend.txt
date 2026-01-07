@@ -1,7 +1,7 @@
 
 ================================================================================
 File: angular.json
-Size: 3.23 kB
+Size: 3.34 kB
 ================================================================================
 
 {
@@ -118,7 +118,7 @@ Size: 3.23 kB
 
 ================================================================================
 File: LICENSE
-Size: 1.08 kB
+Size: 1.1 kB
 ================================================================================
 
 The MIT License (MIT)
@@ -146,7 +146,7 @@ SOFTWARE.
 
 ================================================================================
 File: package.json
-Size: 1.37 kB
+Size: 1.47 kB
 ================================================================================
 
 {
@@ -158,7 +158,7 @@ Size: 1.37 kB
         "build": "ng build",
         "watch": "ng build --watch --configuration development",
         "test": "ng test",
-        "export:all": "folder2txt --output backend.txt C:/Users/capstone/Desktop/cc 106/angularBoilerplate-main --exclude node_modules --exclude .angular --exclude .vscode --exclude .git"
+        "export:all": "folder2txt --output backend.txt D:/classroom/cc 106/offLineBoilerPlateAngular --exclude node_modules --exclude .angular --exclude .vscode --exclude .git"
     },
     "private": true,
     "dependencies": {
@@ -170,6 +170,7 @@ Size: 1.37 kB
         "@angular/platform-browser": "^15.0.0",
         "@angular/platform-browser-dynamic": "^15.0.0",
         "@angular/router": "^15.0.0",
+        "folder2txt": "^1.0.2",
         "rxjs": "~7.5.0",
         "tslib": "^2.3.0",
         "zone.js": "~0.12.0"
@@ -179,19 +180,21 @@ Size: 1.37 kB
         "@angular/cli": "~15.0.1",
         "@angular/compiler-cli": "^15.0.0",
         "@types/jasmine": "~4.3.0",
+        "@types/node": "^16.18.126",
         "jasmine-core": "~4.5.0",
         "karma": "~6.4.0",
         "karma-chrome-launcher": "~3.1.0",
         "karma-coverage": "~2.2.0",
         "karma-jasmine": "~5.1.0",
         "karma-jasmine-html-reporter": "~2.0.0",
-        "typescript": "~4.8.2"
+        "typescript": "^4.8.4"
     }
 }
 
+
 ================================================================================
 File: README.md
-Size: 252 B
+Size: 257 B
 ================================================================================
 
 # angular-15-signup-verification-boilerplate
@@ -203,7 +206,7 @@ Documentation at https://jasonwatmore.com/angular-15-auth-boilerplate-sign-up-wi
 
 ================================================================================
 File: src\app\account\account-routing.module.ts
-Size: 1.06 kB
+Size: 1.08 kB
 ================================================================================
 
 import { NgModule } from '@angular/core';
@@ -237,7 +240,7 @@ export class AccountRoutingModule { }
 
 ================================================================================
 File: src\app\account\account.module.ts
-Size: 923 B
+Size: 950 B
 ================================================================================
 
 import { NgModule } from '@angular/core';
@@ -271,7 +274,7 @@ export class AccountModule { }
 
 ================================================================================
 File: src\app\account\forgot-password.component.html
-Size: 937 B
+Size: 956 B
 ================================================================================
 
 ﻿<h3 class="card-header">Forgot Password</h3>
@@ -297,7 +300,7 @@ Size: 937 B
 
 ================================================================================
 File: src\app\account\forgot-password.component.ts
-Size: 1.46 kB
+Size: 1.5 kB
 ================================================================================
 
 ﻿import { Component, OnInit } from '@angular/core';
@@ -351,7 +354,7 @@ export class ForgotPasswordComponent implements OnInit {
 
 ================================================================================
 File: src\app\account\layout.component.html
-Size: 231 B
+Size: 239 B
 ================================================================================
 
 ﻿<div class="container">
@@ -366,7 +369,7 @@ Size: 231 B
 
 ================================================================================
 File: src\app\account\layout.component.ts
-Size: 482 B
+Size: 498 B
 ================================================================================
 
 ﻿import { Component } from '@angular/core';
@@ -389,7 +392,7 @@ export class LayoutComponent {
 
 ================================================================================
 File: src\app\account\login.component.html
-Size: 1.6 kB
+Size: 1.63 kB
 ================================================================================
 
 ﻿<h3 class="card-header">Login</h3>
@@ -427,7 +430,7 @@ Size: 1.6 kB
 
 ================================================================================
 File: src\app\account\login.component.ts
-Size: 1.82 kB
+Size: 1.88 kB
 ================================================================================
 
 ﻿import { Component, OnInit } from '@angular/core';
@@ -491,7 +494,7 @@ export class LoginComponent implements OnInit {
 
 ================================================================================
 File: src\app\account\register.component.html
-Size: 4.29 kB
+Size: 4.36 kB
 ================================================================================
 
 ﻿<h3 class="card-header">Register</h3>
@@ -569,7 +572,7 @@ Size: 4.29 kB
 
 ================================================================================
 File: src\app\account\register.component.ts
-Size: 2.22 kB
+Size: 2.29 kB
 ================================================================================
 
 ﻿import { Component, OnInit } from '@angular/core';
@@ -640,7 +643,7 @@ export class RegisterComponent implements OnInit {
 
 ================================================================================
 File: src\app\account\reset-password.component.html
-Size: 1.91 kB
+Size: 1.94 kB
 ================================================================================
 
 ﻿<h3 class="card-header">Reset Password</h3>
@@ -680,7 +683,7 @@ Size: 1.91 kB
 
 ================================================================================
 File: src\app\account\reset-password.component.ts
-Size: 2.72 kB
+Size: 2.81 kB
 ================================================================================
 
 ﻿import { Component, OnInit } from '@angular/core';
@@ -772,7 +775,7 @@ export class ResetPasswordComponent implements OnInit {
 
 ================================================================================
 File: src\app\account\verify-email.component.html
-Size: 355 B
+Size: 363 B
 ================================================================================
 
 ﻿<h3 class="card-header">Verify Email</h3>
@@ -787,7 +790,7 @@ Size: 355 B
 
 ================================================================================
 File: src\app\account\verify-email.component.ts
-Size: 1.36 kB
+Size: 1.4 kB
 ================================================================================
 
 ﻿import { Component, OnInit } from '@angular/core';
@@ -835,7 +838,7 @@ export class VerifyEmailComponent implements OnInit {
 
 ================================================================================
 File: src\app\admin\accounts\accounts-routing.module.ts
-Size: 518 B
+Size: 534 B
 ================================================================================
 
 import { NgModule } from '@angular/core';
@@ -858,7 +861,7 @@ export class AccountsRoutingModule { }
 
 ================================================================================
 File: src\app\admin\accounts\accounts.module.ts
-Size: 543 B
+Size: 562 B
 ================================================================================
 
 import { NgModule } from '@angular/core';
@@ -884,7 +887,7 @@ export class AccountsModule { }
 
 ================================================================================
 File: src\app\admin\accounts\add-edit.component.html
-Size: 4.45 kB
+Size: 4.53 kB
 ================================================================================
 
 ﻿<h1>{{title}}</h1>
@@ -975,7 +978,7 @@ Size: 4.45 kB
 
 ================================================================================
 File: src\app\admin\accounts\add-edit.component.ts
-Size: 3.1 kB
+Size: 3.2 kB
 ================================================================================
 
 ﻿import { Component, OnInit } from '@angular/core';
@@ -1077,7 +1080,7 @@ export class AddEditComponent implements OnInit {
 
 ================================================================================
 File: src\app\admin\accounts\list.component.html
-Size: 1.44 kB
+Size: 1.47 kB
 ================================================================================
 
 ﻿<h1>Accounts</h1>
@@ -1115,7 +1118,7 @@ Size: 1.44 kB
 
 ================================================================================
 File: src\app\admin\accounts\list.component.ts
-Size: 841 B
+Size: 867 B
 ================================================================================
 
 ﻿import { Component, OnInit } from '@angular/core';
@@ -1148,7 +1151,7 @@ export class ListComponent implements OnInit {
 
 ================================================================================
 File: src\app\admin\admin-routing.module.ts
-Size: 786 B
+Size: 810 B
 ================================================================================
 
 import { NgModule } from '@angular/core';
@@ -1179,7 +1182,7 @@ export class AdminRoutingModule { }
 
 ================================================================================
 File: src\app\admin\admin.module.ts
-Size: 618 B
+Size: 639 B
 ================================================================================
 
 import { NgModule } from '@angular/core';
@@ -1207,7 +1210,7 @@ export class AdminModule { }
 
 ================================================================================
 File: src\app\admin\layout.component.html
-Size: 106 B
+Size: 110 B
 ================================================================================
 
 ﻿<div class="p-4">
@@ -1218,7 +1221,7 @@ Size: 106 B
 
 ================================================================================
 File: src\app\admin\layout.component.ts
-Size: 132 B
+Size: 135 B
 ================================================================================
 
 ﻿import { Component } from '@angular/core';
@@ -1228,7 +1231,7 @@ export class LayoutComponent { }
 
 ================================================================================
 File: src\app\admin\overview.component.html
-Size: 217 B
+Size: 223 B
 ================================================================================
 
 ﻿<div class="p-4">
@@ -1241,7 +1244,7 @@ Size: 217 B
 
 ================================================================================
 File: src\app\admin\overview.component.ts
-Size: 136 B
+Size: 139 B
 ================================================================================
 
 ﻿import { Component } from '@angular/core';
@@ -1251,7 +1254,7 @@ export class OverviewComponent { }
 
 ================================================================================
 File: src\app\admin\subnav.component.html
-Size: 207 B
+Size: 211 B
 ================================================================================
 
 <nav class="admin-nav navbar navbar-expand navbar-light px-3">
@@ -1262,7 +1265,7 @@ Size: 207 B
 
 ================================================================================
 File: src\app\admin\subnav.component.ts
-Size: 129 B
+Size: 132 B
 ================================================================================
 
 import { Component } from '@angular/core';
@@ -1272,7 +1275,7 @@ export class SubNavComponent { }
 
 ================================================================================
 File: src\app\app-routing.module.ts
-Size: 1.01 kB
+Size: 1.04 kB
 ================================================================================
 
 import { NgModule } from '@angular/core';
@@ -1305,7 +1308,7 @@ export class AppRoutingModule { }
 
 ================================================================================
 File: src\app\app.component.html
-Size: 896 B
+Size: 915 B
 ================================================================================
 
 ﻿<div class="app-container" [ngClass]="{ 'bg-light': account }">
@@ -1331,7 +1334,7 @@ Size: 896 B
 
 ================================================================================
 File: src\app\app.component.ts
-Size: 480 B
+Size: 497 B
 ================================================================================
 
 ﻿import { Component } from '@angular/core';
@@ -1355,7 +1358,7 @@ export class AppComponent {
 
 ================================================================================
 File: src\app\app.module.ts
-Size: 1.31 kB
+Size: 1.36 kB
 ================================================================================
 
 ﻿import { NgModule, APP_INITIALIZER } from '@angular/core';
@@ -1376,6 +1379,7 @@ import { AppComponent } from './app.component';
 import { AlertComponent } from './_components';
 import { HomeComponent } from './home';
 
+
 @NgModule({
     imports: [
         BrowserModule,
@@ -1386,7 +1390,7 @@ import { HomeComponent } from './home';
     declarations: [
         AppComponent,
         AlertComponent,
-        HomeComponent
+        HomeComponent,
     ],
     providers: [
         { provide: APP_INITIALIZER, useFactory: appInitializer, multi: true, deps: [AccountService] },
@@ -1403,7 +1407,7 @@ export class AppModule { }
 
 ================================================================================
 File: src\app\home\home.component.html
-Size: 166 B
+Size: 171 B
 ================================================================================
 
 ﻿<div class="p-4">
@@ -1415,7 +1419,7 @@ Size: 166 B
 
 ================================================================================
 File: src\app\home\home.component.ts
-Size: 287 B
+Size: 296 B
 ================================================================================
 
 ﻿import { Component } from '@angular/core';
@@ -1438,7 +1442,7 @@ Size: 36 B
 
 ================================================================================
 File: src\app\profile\details.component.html
-Size: 238 B
+Size: 243 B
 ================================================================================
 
 ﻿<h1>My Profile</h1>
@@ -1450,7 +1454,7 @@ Size: 238 B
 
 ================================================================================
 File: src\app\profile\details.component.ts
-Size: 293 B
+Size: 302 B
 ================================================================================
 
 ﻿import { Component } from '@angular/core';
@@ -1466,7 +1470,7 @@ export class DetailsComponent {
 
 ================================================================================
 File: src\app\profile\layout.component.html
-Size: 106 B
+Size: 110 B
 ================================================================================
 
 ﻿<div class="p-4">
@@ -1477,7 +1481,7 @@ Size: 106 B
 
 ================================================================================
 File: src\app\profile\layout.component.ts
-Size: 132 B
+Size: 135 B
 ================================================================================
 
 ﻿import { Component } from '@angular/core';
@@ -1487,7 +1491,7 @@ export class LayoutComponent { }
 
 ================================================================================
 File: src\app\profile\profile-routing.module.ts
-Size: 621 B
+Size: 642 B
 ================================================================================
 
 import { NgModule } from '@angular/core';
@@ -1515,7 +1519,7 @@ export class ProfileRoutingModule { }
 
 ================================================================================
 File: src\app\profile\profile.module.ts
-Size: 623 B
+Size: 644 B
 ================================================================================
 
 import { NgModule } from '@angular/core';
@@ -1543,7 +1547,7 @@ export class ProfileModule { }
 
 ================================================================================
 File: src\app\profile\update.component.html
-Size: 3.87 kB
+Size: 3.94 kB
 ================================================================================
 
 ﻿<h1>Update Profile</h1>
@@ -1620,7 +1624,7 @@ Size: 3.87 kB
 
 ================================================================================
 File: src\app\profile\update.component.ts
-Size: 2.59 kB
+Size: 2.66 kB
 ================================================================================
 
 ﻿import { Component, OnInit } from '@angular/core';
@@ -1703,7 +1707,7 @@ export class UpdateComponent implements OnInit {
 
 ================================================================================
 File: src\app\_components\alert.component.html
-Size: 307 B
+Size: 314 B
 ================================================================================
 
 ﻿<div *ngIf="alerts.length" class="container">
@@ -1717,7 +1721,7 @@ Size: 307 B
 
 ================================================================================
 File: src\app\_components\alert.component.ts
-Size: 3.07 kB
+Size: 3.16 kB
 ================================================================================
 
 ﻿import { Component, OnInit, OnDestroy, Input } from '@angular/core';
@@ -1819,7 +1823,7 @@ export class AlertComponent implements OnInit, OnDestroy {
 
 ================================================================================
 File: src\app\_components\index.ts
-Size: 35 B
+Size: 36 B
 ================================================================================
 
 export * from './alert.component';
@@ -1827,7 +1831,7 @@ export * from './alert.component';
 
 ================================================================================
 File: src\app\_helpers\app.initializer.ts
-Size: 326 B
+Size: 336 B
 ================================================================================
 
 import { catchError, of } from 'rxjs';
@@ -1844,7 +1848,7 @@ export function appInitializer(accountService: AccountService) {
 
 ================================================================================
 File: src\app\_helpers\auth.guard.ts
-Size: 1.1 kB
+Size: 1.13 kB
 ================================================================================
 
 ﻿import { Injectable } from '@angular/core';
@@ -1881,7 +1885,7 @@ export class AuthGuard implements CanActivate {
 
 ================================================================================
 File: src\app\_helpers\error.interceptor.ts
-Size: 965 B
+Size: 988 B
 ================================================================================
 
 import { Injectable } from '@angular/core';
@@ -1911,7 +1915,7 @@ export class ErrorInterceptor implements HttpInterceptor {
 
 ================================================================================
 File: src\app\_helpers\fake-backend.ts
-Size: 15.91 kB
+Size: 16.3 kB
 ================================================================================
 
 ﻿import { Injectable } from '@angular/core';
@@ -2314,7 +2318,7 @@ export let fakeBackendProvider = {
 
 ================================================================================
 File: src\app\_helpers\index.ts
-Size: 211 B
+Size: 216 B
 ================================================================================
 
 ﻿export * from './app.initializer';
@@ -2326,7 +2330,7 @@ export * from './must-match.validator';
 
 ================================================================================
 File: src\app\_helpers\jwt.interceptor.ts
-Size: 998 B
+Size: 1.02 kB
 ================================================================================
 
 import { Injectable } from '@angular/core';
@@ -2357,7 +2361,7 @@ export class JwtInterceptor implements HttpInterceptor {
 
 ================================================================================
 File: src\app\_helpers\must-match.validator.ts
-Size: 889 B
+Size: 914 B
 ================================================================================
 
 import { AbstractControl } from '@angular/forms';
@@ -2389,7 +2393,7 @@ export function MustMatch(controlName: string, matchingControlName: string) {
 
 ================================================================================
 File: src\app\_models\account.ts
-Size: 210 B
+Size: 220 B
 ================================================================================
 
 ﻿import { Role } from './role';
@@ -2406,7 +2410,7 @@ export class Account {
 
 ================================================================================
 File: src\app\_models\alert.ts
-Size: 429 B
+Size: 453 B
 ================================================================================
 
 export class Alert {
@@ -2437,7 +2441,7 @@ export class AlertOptions {
 
 ================================================================================
 File: src\app\_models\index.ts
-Size: 79 B
+Size: 82 B
 ================================================================================
 
 ﻿export * from './account';
@@ -2447,7 +2451,7 @@ export * from './role';
 
 ================================================================================
 File: src\app\_models\role.ts
-Size: 59 B
+Size: 62 B
 ================================================================================
 
 export enum Role {
@@ -2457,7 +2461,7 @@ export enum Role {
 
 ================================================================================
 File: src\app\_services\account.service.ts
-Size: 4.21 kB
+Size: 4.34 kB
 ================================================================================
 
 ﻿import { Injectable } from '@angular/core';
@@ -2589,7 +2593,7 @@ export class AccountService {
 
 ================================================================================
 File: src\app\_services\alert.service.ts
-Size: 1.45 kB
+Size: 1.49 kB
 ================================================================================
 
 ﻿import { Injectable } from '@angular/core';
@@ -2640,7 +2644,7 @@ export class AlertService {
 
 ================================================================================
 File: src\app\_services\index.ts
-Size: 70 B
+Size: 71 B
 ================================================================================
 
 ﻿export * from './account.service';
@@ -2648,7 +2652,7 @@ export * from './alert.service';
 
 ================================================================================
 File: src\environments\environment.prod.ts
-Size: 90 B
+Size: 94 B
 ================================================================================
 
 export const environment = {
@@ -2659,7 +2663,7 @@ export const environment = {
 
 ================================================================================
 File: src\environments\environment.ts
-Size: 701 B
+Size: 718 B
 ================================================================================
 
 // This file can be replaced during build by using the `fileReplacements` array.
@@ -2683,7 +2687,7 @@ export const environment = {
 
 ================================================================================
 File: src\index.html
-Size: 846 B
+Size: 876 B
 ================================================================================
 
 <!DOCTYPE html>
@@ -2705,7 +2709,7 @@ Size: 846 B
             <a href="https://jasonwatmore.com/angular-18-auth-boilerplate-sign-up-with-verification-login-and-forgot-password" target="_blank">Angular 9999  Auth Boilerplate - Sign Up with Verification, Login and Forgot Password</a>
         </p>
         <p>
-            <a href="https://ninojusay2@gmail.com" target="_blank">Jusay</a>
+            <a href="https://github.com/jakelorrenzesabal" target="_blank">Jake</a>
         </p>
     </div>
 </body>
@@ -2713,7 +2717,7 @@ Size: 846 B
 
 ================================================================================
 File: src\main.ts
-Size: 376 B
+Size: 388 B
 ================================================================================
 
 import { enableProdMode } from '@angular/core';
@@ -2732,7 +2736,7 @@ platformBrowserDynamic().bootstrapModule(AppModule)
 
 ================================================================================
 File: src\polyfills.ts
-Size: 2.34 kB
+Size: 2.39 kB
 ================================================================================
 
 /**
@@ -2792,7 +2796,7 @@ import 'zone.js';  // Included with Angular CLI.
 
 ================================================================================
 File: src\styles.less
-Size: 341 B
+Size: 357 B
 ================================================================================
 
 /* You can add global styles to this file, and also import other style files */
@@ -2815,7 +2819,7 @@ Size: 341 B
 
 ================================================================================
 File: src\test.ts
-Size: 749 B
+Size: 775 B
 ================================================================================
 
 // This file is required by karma.conf.js and loads recursively all the .spec and framework files
@@ -2848,7 +2852,7 @@ context.keys().forEach(context);
 
 ================================================================================
 File: tsconfig.app.json
-Size: 320 B
+Size: 334 B
 ================================================================================
 
 /* To learn more about this file see: https://angular.io/config/tsconfig. */
@@ -2869,7 +2873,7 @@ Size: 320 B
 
 ================================================================================
 File: tsconfig.json
-Size: 1.14 kB
+Size: 1.18 kB
 ================================================================================
 
 /* To learn more about this file see: https://angular.io/config/tsconfig. */
@@ -2912,7 +2916,7 @@ Size: 1.14 kB
 
 ================================================================================
 File: tsconfig.spec.json
-Size: 380 B
+Size: 397 B
 ================================================================================
 
 /* To learn more about this file see: https://angular.io/config/tsconfig. */

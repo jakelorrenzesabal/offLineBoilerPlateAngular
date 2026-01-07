@@ -1,0 +1,15 @@
+<div class="chat-container">
+  <div class="chat-messages">
+    <div *ngFor="let msg of messages"
+         [class.user]="msg.from === 'user'"
+         [class.ai]="msg.from === 'ai'">
+      {{ msg.text }}
+    </div>
+  </div>
+
+  <input
+    [(ngModel)]="userMessage"
+    placeholder="Ask the system..."
+    (keyup.enter)="sendMessage()"
+  />
+</div>
